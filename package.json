@@ -1,18 +1,1 @@
-{
-  "name": "@caffeine/template-app",
-  "type": "module",
-  "engines": {
-    "node": ">=16.0.0",
-    "pnpm": ">=7.0.0",
-    "npm": "please use pnpm"
-  },
-  "scripts": {
-    "build": "pnpm -r --if-present run build",
-    "typecheck": "pnpm -r --if-present run typecheck",
-    "check": "pnpm -r --if-present run check",
-    "fix": "pnpm -r --if-present run fix"
-  },
-  "devDependencies": {
-    "sharp": "^0.34.4"
-  }
-}
+{\n  "name": "your-project-name",\n  "version": "1.0.0",\n  "description": "Your project description",\n  "main": "index.js",\n  "scripts": {\n    "start": "electron .",\n    "build": "electron-builder"\n  },\n  "dependencies": {\n    "electron": "^latest_version",\n    "electron-builder": "^latest_version"\n  }\n  // other existing fields...\n}
